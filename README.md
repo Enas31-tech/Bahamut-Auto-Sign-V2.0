@@ -5,19 +5,19 @@
 
 **每天的簽到，交給雲端。**
 
-![Version](https://img.shields.io/badge/version-v2.0.5--preview-147d80?style=flat-square)
+![Version](https://img.shields.io/badge/version-v2.1.0--preview-147d80?style=flat-square)
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub-Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Language](https://img.shields.io/badge/語言-繁體中文-64748b?style=flat-square)
 
 [![建立私人專案](https://img.shields.io/badge/開始使用-建立私人專案-16816f?style=for-the-badge&logo=github)](https://github.com/new?template_owner=Enas31-tech&template_name=Bahamut-Auto-Sign-V2.0-Preview&visibility=private)
-[![請我喝咖啡](https://img.shields.io/badge/☕_請我喝咖啡-支持開發-f3c78c?style=for-the-badge&labelColor=805442)](https://enas31-tech.github.io/Bahamut-Auto-Sign-V2.0-Preview/support/)
+[![請我喝咖啡](https://img.shields.io/badge/☕_請我喝咖啡-支持開發-f3c78c?style=for-the-badge&labelColor=805442)](https://enas31-tech.github.io/Bahamut-Auto-Sign-V2.0-Preview/support/index.html)
 
 [專案網站](https://enas31-tech.github.io/Bahamut-Auto-Sign-V2.0-Preview/) · [English](README.en.md) · [部署指南](DEPLOY.md) · [更新紀錄](CHANGELOG.md) · [安全政策](SECURITY.md)
 
 </div>
 
-> **Public Preview**：非官方工具。公開範本及網站須由維護者啟用；本版僅支援未開啟兩步驟驗證的帳號。請先確認服務規範與第三方再散布權利，勿將私人測試庫公開。
+> **Public Preview**：非官方工具。公開範本及網站須由維護者啟用；本版支援一般登入與 TOTP 兩步驟驗證（TOTP 真實登入尚待驗證）。請先確認服務規範與第三方再散布權利，勿將私人測試庫公開。
 
 ## ✨ 功能特色
 
@@ -26,6 +26,7 @@
 | ☁️ 雲端執行 | 不必保持電腦或手機開機 |
 | 🕒 三時段防漏簽 | 08:15、14:15、22:15（台灣時間） |
 | ✓ 即時驗證 | 查詢簽到狀態，已驗證的當日紀錄跳過後續登入 |
+| 🔑 TOTP 驗證 | 選填驗證器原始密鑰，支援六位數時間型驗證碼 |
 | 🔒 安全保護 | 安全異常停止重試，人工排除後可解除鎖定 |
 | 📊 紀錄報告 | 私人庫保存每日紀錄、月份統計及連續驗證天數 |
 | ✉️ 異常通知 | GitHub 原生失敗通知，須自行啟用 Email |
@@ -44,6 +45,11 @@
 | :--- | :--- |
 | `USER_ACCOUNT` | 巴哈姆特登入帳號 |
 | `USER_PASSWORD` | 巴哈姆特登入密碼 |
+| `TOTP_SECRET` | 僅開啟 TOTP 兩步驟驗證者設定：驗證器原始 Base32 密鑰 |
+
+未開啟兩步驟驗證者不需新增第三項。已開啟者請使用官方設定時提供的原始密鑰（不是每 30 秒變動的六位數）。若無法安全取得原始密鑰，請維持人工驗證，不要使用第三方網站解碼或分享驗證 QR。
+
+**安全提醒：** 將帳密和 TOTP 密鑰同存於 GitHub Secrets 會降低雙因素隔離效果。若不接受此風險，請勿使用雲端自動登入；建議人工簽到。不要在公開庫設定 Secrets。
 
 請勿將帳密寫入 README、程式碼、Issues 或日誌。工作流程已明確指定簽到任務 `contents: write`，一般不需放寬全庫預設權限；若組織政策阻擋寫入，請洽管理員。
 
@@ -69,7 +75,7 @@ GitHub 排程可能延遲；已驗證的當日紀錄會略過後續登入。暫�
 
 如果這個工具讓你的每日簽到更輕鬆，歡迎請我喝一杯咖啡，支持後續維護與相容性改善。支持完全自願，不影響任何功能。
 
-[![請我喝咖啡](https://img.shields.io/badge/☕_請我喝咖啡-支持開發-f3c78c?style=for-the-badge&labelColor=805442)](https://enas31-tech.github.io/Bahamut-Auto-Sign-V2.0-Preview/support/) · [PayPal 直接支持](https://www.paypal.com/ncp/payment/TGQYT6FMRA7J4)
+[![請我喝咖啡](https://img.shields.io/badge/☕_請我喝咖啡-支持開發-f3c78c?style=for-the-badge&labelColor=805442)](https://enas31-tech.github.io/Bahamut-Auto-Sign-V2.0-Preview/support/index.html) · [PayPal 直接支持](https://www.paypal.com/ncp/payment/TGQYT6FMRA7J4)
 
 作者其他專案：[Illustrator 中文工具箱](https://github.com/Enas31-tech/Ladygin-Illustrator-zh-TW)
 
@@ -90,7 +96,7 @@ GitHub 排程可能延遲；已驗證的當日紀錄會略過後續登入。暫�
 </details>
 <details><summary><b>遇到安全鎖定或驗證碼？</b></summary>
 
-先在巴哈網站人工處理，確認帳密及帳號狀態。排除問題後才手動執行並勾選 reset_block。程式不會繞過驗證，也不支援開啟兩步驟驗證的帳號。
+先在巴哈網站人工處理，確認帳密及帳號狀態。排除問題後才手動執行並勾選 reset_block。程式不會繞過驗證；TOTP 錯誤或其他安全驗證要求會停止，不會降級登入。簡訊、Email、推播及硬體金鑰驗證不支援。
 </details>
 <details><summary><b>可以修改時間嗎？</b></summary>
 
@@ -122,6 +128,6 @@ py -3.12 -m unittest discover -s tests -v
 
 ## 📌 版本驗收
 
-V2.0 已通過私人庫離線測試、真實帳號已簽到狀態查詢及紀錄提交。跨日自動簽到、補簽、Email 通知與範本安裝仍待實機驗證。V2.0.5 為文件與網站更新，未修改簽到核心。
+V2.0 已通過私人庫離線測試、真實帳號已簽到狀態查詢及紀錄提交。跨日自動簽到、補簽、Email 通知與範本安裝仍待實機驗證。V2.1.0 新增 TOTP 離線測試；真實兩步驟登入及跨日排程仍待驗證。
 
 [來源與授權說明](CREDITS.md)

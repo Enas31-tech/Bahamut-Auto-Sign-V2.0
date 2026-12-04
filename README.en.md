@@ -1,8 +1,8 @@
-# Bahamut Auto Sign V2.0.4 Public Preview
+# Bahamut Auto Sign V2.1.0 Public Preview
 
-Unofficial Python 3.12 daily check-in utility. Default schedule: 08:15, 14:15 and 22:15 Asia/Taipei. Verified days skip subsequent login attempts. Temporary errors defer to the next scheduled slot; safety errors require manual account review. Accounts requiring additional authentication are not supported.
+Unofficial Python 3.12 daily check-in utility. Default schedule: 08:15, 14:15 and 22:15 Asia/Taipei. Verified days skip subsequent login attempts. Temporary errors defer to the next scheduled slot; safety errors require manual account review. Optional TOTP authenticator support is available; live TOTP login is unverified. SMS, email, push and security keys are not supported.
 
-See [deployment guide](DEPLOY.md) for template-based setup and GitHub Desktop publishing. Create a new **private** repository with main as the default branch, upload the entire tree, and set repository Actions secrets USER_ACCOUNT and USER_PASSWORD. Allow the workflow to commit the state and report files. Run Bahamut Daily Sign-in manually without reset_block. Confirm the actual check-in on Bahamut and inspect the committed report. Enable GitHub Actions failure email notifications in your GitHub account settings. Public repositories skip the sign-in job.
+See [deployment guide](DEPLOY.md) for template-based setup and GitHub Desktop publishing. Create a new **private** repository with main as the default branch, upload the entire tree, and set repository Actions secrets USER_ACCOUNT and USER_PASSWORD. For TOTP accounts, also set TOTP_SECRET to the original Base32 authenticator seed (not a six-digit code). Storing both factors in GitHub reduces their separation; use manual sign-in if unacceptable. Allow the workflow to commit the state and report files. Run Bahamut Daily Sign-in manually without reset_block. Confirm the actual check-in on Bahamut and inspect the committed report. Enable GitHub Actions failure email notifications in your GitHub account settings. Public repositories skip the sign-in job.
 
 Offline tests: `python -m pip install -r requirements.txt` then `python -m unittest discover -s tests -v`. Local execution with securely provided environment variables: `python -m baha` (no built-in scheduler).
 
@@ -12,4 +12,4 @@ Reference: https://home.gamer.com.tw/artwork.php?sn=6276058 . The architecture i
 
 ## Project website and support
 
-[Project website](https://enas31-tech.github.io/Bahamut-Auto-Sign-V2.0-Preview/) · [Support development](https://enas31-tech.github.io/Bahamut-Auto-Sign-V2.0-Preview/support/) · [PayPal](https://www.paypal.com/ncp/payment/TGQYT6FMRA7J4). Contributions are voluntary. The website is served from `docs/` via GitHub Pages on the public source repository; private users need not enable Pages. Links require the maintainer to publish and enable the template and Pages first. V2.0.4 changes documentation and presentation only.
+[Project website](https://enas31-tech.github.io/Bahamut-Auto-Sign-V2.0-Preview/) · [Support development](https://enas31-tech.github.io/Bahamut-Auto-Sign-V2.0-Preview/support/index.html) · [PayPal](https://www.paypal.com/ncp/payment/TGQYT6FMRA7J4). Contributions are voluntary. The website is served from `docs/` via GitHub Pages on the public source repository; private users need not enable Pages. Links require the maintainer to publish and enable the template and Pages first. V2.1.0 adds optional TOTP support with offline tests; live TOTP login remains unverified.
