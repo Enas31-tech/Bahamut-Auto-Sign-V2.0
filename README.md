@@ -5,7 +5,7 @@
 
 **每天的簽到，交給雲端。**
 
-![Version](https://img.shields.io/badge/version-v2.0.4--preview-147d80?style=flat-square)
+![Version](https://img.shields.io/badge/version-v2.0.5--preview-147d80?style=flat-square)
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub-Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Language](https://img.shields.io/badge/語言-繁體中文-64748b?style=flat-square)
@@ -120,6 +120,8 @@ py -3.12 -m unittest discover -s tests -v
 維護者初次發布、範本及網站設定請見 [DEPLOY.md](DEPLOY.md)。請勿將私人簽到紀錄或 Git 歷史帶入公開來源庫。
 
 
-## 📌 驗收、致謝及權利
+## 📌 版本驗收
 
-V2.0 已通過私人庫離線測試、真實帳號已簽到狀態查詢及紀錄提交。跨日自動簽到、補簽、Email 通知與範本安裝仍待實機驗證。V2.0.4 為文件與網站更新，未修改簽到核心。
+V2.0 已通過私人庫離線測試、真實帳號已簽到狀態查詢及紀錄提交。跨日自動簽到、補簽、Email 通知與範本安裝仍待實機驗證。V2.0.5 為文件與網站更新，未修改簽到核心。
+
+[來源與授權說明](CREDITS.md)
