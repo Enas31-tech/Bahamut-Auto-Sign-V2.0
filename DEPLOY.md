@@ -5,7 +5,7 @@
 確認原始技術來源的再散布授權與服務規範後，才可公開發布。不要公開已有私人紀錄的測試庫。
 
 1. 安裝並登入 [GitHub Desktop](https://desktop.github.com/)（不需要 PowerShell 或部署腳本）。
-2. File → New repository，名稱 Bahamut-Auto-Sign，選擇空白位置建立全新本機庫；不要選擇既有私人庫。
+2. File → New repository，名稱 Bahamut-Auto-Sign-V2.0-Preview，選擇空白位置建立全新本機庫；不要選擇既有私人庫。
 3. 解壓本發行 ZIP，把全部內容複製到剛建立的本機庫根目錄，包含 `.github` 與 `.gitignore`。不要覆蓋 `.git`，不要複製私人測試庫的任何資料。
 4. 在 Desktop 的 Changes 確認 `.github/workflows/actions.yml`、`.github/workflows/tests.yml` 以及其他來源檔案均存在，且無帳密、私人紀錄或環境檔。Commit to main，然後 Publish repository。僅於授權確認後取消 Keep this code private。
 5. 在 GitHub 的 Settings → General 勾選 Template repository。公開來源庫不設定帳密。
@@ -21,4 +21,4 @@ English: After rights clearance, create a fresh repository in GitHub Desktop, co
 
 ## 專案網站（GitHub Pages）
 
-公開來源庫名稱預設 `Bahamut-Auto-Sign`。在 Settings → Pages 選擇 Deploy from a branch、main、/docs，按 Save。首頁預期為 https://enas31-tech.github.io/Bahamut-Auto-Sign/ ，支持頁為 /support/。如果使用其他庫名，須同步修改 README 及 docs 網站的絕對連結。範本入口須於 Settings → General 勾選 Template repository 後才可使用。首次發布前請核對 PayPal 收款資訊；本版沒有銀行 QR Code。公開庫不得設定巴哈帳密，私人使用者無須啟用 Pages。
+公開來源庫名稱預設 `Bahamut-Auto-Sign-V2.0-Preview`。在 Settings → Pages 選擇 Deploy from a branch、main、/docs，按 Save。首頁預期為 https://enas31-tech.github.io/Bahamut-Auto-Sign-V2.0-Preview/ ，支持頁為 /support/。如果使用其他庫名，須同步修改 README 及 docs 網站的絕對連結。範本入口須於 Settings → General 勾選 Template repository 後才可使用。首次發布前請核對 PayPal 收款資訊；本版沒有銀行 QR Code。公開庫不得設定巴哈帳密，私人使用者無須啟用 Pages。

@@ -1,3 +1,9 @@
+# V2.0.4 Public Preview
+
+- 修正公開儲存庫、GitHub Pages 與範本連結。
+- README 支持開發區塊移至 Email 通知上方。
+- 簽到核心與工作流程不變。
+
 # V2.0.3 Public Preview
 
 - 重整 README、快速安裝與 FAQ。

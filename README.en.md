@@ -1,4 +1,4 @@
-# Bahamut Auto Sign V2.0.3 Public Preview
+# Bahamut Auto Sign V2.0.4 Public Preview
 
 Unofficial Python 3.12 daily check-in utility. Default schedule: 08:15, 14:15 and 22:15 Asia/Taipei. Verified days skip subsequent login attempts. Temporary errors defer to the next scheduled slot; safety errors require manual account review. Accounts requiring additional authentication are not supported.
 
@@ -12,4 +12,4 @@ Reference: https://home.gamer.com.tw/artwork.php?sn=6276058 . The architecture i
 
 ## Project website and support
 
-[Project website](https://enas31-tech.github.io/Bahamut-Auto-Sign/) · [Support development](https://enas31-tech.github.io/Bahamut-Auto-Sign/support/) · [PayPal](https://www.paypal.com/ncp/payment/TGQYT6FMRA7J4). Contributions are voluntary. The website is served from `docs/` via GitHub Pages on the public source repository; private users need not enable Pages. Links require the maintainer to publish and enable the template and Pages first. V2.0.3 changes documentation and presentation only.
+[Project website](https://enas31-tech.github.io/Bahamut-Auto-Sign-V2.0-Preview/) · [Support development](https://enas31-tech.github.io/Bahamut-Auto-Sign-V2.0-Preview/support/) · [PayPal](https://www.paypal.com/ncp/payment/TGQYT6FMRA7J4). Contributions are voluntary. The website is served from `docs/` via GitHub Pages on the public source repository; private users need not enable Pages. Links require the maintainer to publish and enable the template and Pages first. V2.0.4 changes documentation and presentation only.

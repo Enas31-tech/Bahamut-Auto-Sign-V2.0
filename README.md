@@ -5,15 +5,15 @@
 
 **每天的簽到，交給雲端。**
 
-![Version](https://img.shields.io/badge/version-v2.0.3--preview-147d80?style=flat-square)
+![Version](https://img.shields.io/badge/version-v2.0.4--preview-147d80?style=flat-square)
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub-Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Language](https://img.shields.io/badge/語言-繁體中文-64748b?style=flat-square)
 
-[![建立私人專案](https://img.shields.io/badge/開始使用-建立私人專案-16816f?style=for-the-badge&logo=github)](https://github.com/new?template_owner=Enas31-tech&template_name=Bahamut-Auto-Sign&visibility=private)
-[![請我喝咖啡](https://img.shields.io/badge/☕_請我喝咖啡-支持開發-f3c78c?style=for-the-badge&labelColor=805442)](https://enas31-tech.github.io/Bahamut-Auto-Sign/support/)
+[![建立私人專案](https://img.shields.io/badge/開始使用-建立私人專案-16816f?style=for-the-badge&logo=github)](https://github.com/new?template_owner=Enas31-tech&template_name=Bahamut-Auto-Sign-V2.0-Preview&visibility=private)
+[![請我喝咖啡](https://img.shields.io/badge/☕_請我喝咖啡-支持開發-f3c78c?style=for-the-badge&labelColor=805442)](https://enas31-tech.github.io/Bahamut-Auto-Sign-V2.0-Preview/support/)
 
-[專案網站](https://enas31-tech.github.io/Bahamut-Auto-Sign/) · [English](README.en.md) · [部署指南](DEPLOY.md) · [更新紀錄](CHANGELOG.md) · [安全政策](SECURITY.md)
+[專案網站](https://enas31-tech.github.io/Bahamut-Auto-Sign-V2.0-Preview/) · [English](README.en.md) · [部署指南](DEPLOY.md) · [更新紀錄](CHANGELOG.md) · [安全政策](SECURITY.md)
 
 </div>
 
@@ -65,6 +65,15 @@
 
 GitHub 排程可能延遲；已驗證的當日紀錄會略過後續登入。暫時網路錯誤留待下一時段，不密集重試。帳號安全異常立即回報失敗並停止重試。
 
+## ☕ 支持開發
+
+如果這個工具讓你的每日簽到更輕鬆，歡迎請我喝一杯咖啡，支持後續維護與相容性改善。支持完全自願，不影響任何功能。
+
+[![請我喝咖啡](https://img.shields.io/badge/☕_請我喝咖啡-支持開發-f3c78c?style=for-the-badge&labelColor=805442)](https://enas31-tech.github.io/Bahamut-Auto-Sign-V2.0-Preview/support/) · [PayPal 直接支持](https://www.paypal.com/ncp/payment/TGQYT6FMRA7J4)
+
+作者其他專案：[Illustrator 中文工具箱](https://github.com/Enas31-tech/Ladygin-Illustrator-zh-TW)
+
+
 ## 📬 Email 通知
 
 前往 [GitHub 個人通知設定](https://github.com/settings/notifications)，找到 Actions 通知，啟用 Email 與僅失敗通知（若介面提供）。通知由 GitHub 發送，沒有獨立 SMTP，也不使用 Discord 或 LINE。通知送達須視帳號設定及 GitHub 服務而定。
@@ -110,16 +119,9 @@ py -3.12 -m unittest discover -s tests -v
 
 維護者初次發布、範本及網站設定請見 [DEPLOY.md](DEPLOY.md)。請勿將私人簽到紀錄或 Git 歷史帶入公開來源庫。
 
-## ☕ 支持開發
-
-如果這個工具讓你的每日簽到更輕鬆，歡迎請我喝一杯咖啡，支持後續維護與相容性改善。支持完全自願，不影響任何功能。
-
-[![請我喝咖啡](https://img.shields.io/badge/☕_請我喝咖啡-支持開發-f3c78c?style=for-the-badge&labelColor=805442)](https://enas31-tech.github.io/Bahamut-Auto-Sign/support/) · [PayPal 直接支持](https://www.paypal.com/ncp/payment/TGQYT6FMRA7J4)
-
-作者其他專案：[Illustrator 中文工具箱](https://github.com/Enas31-tech/Ladygin-Illustrator-zh-TW)
 
 ## 📌 驗收、致謝及權利
 
-V2.0 已通過私人庫離線測試、真實帳號已簽到狀態查詢及紀錄提交。跨日自動簽到、補簽、Email 通知與範本安裝仍待實機驗證。V2.0.3 為文件與網站更新，未修改簽到核心。
+V2.0 已通過私人庫離線測試、真實帳號已簽到狀態查詢及紀錄提交。跨日自動簽到、補簽、Email 通知與範本安裝仍待實機驗證。V2.0.4 為文件與網站更新，未修改簽到核心。
 
 技術參考：[巴哈姆特自動簽到文章](https://home.gamer.com.tw/artwork.php?sn=6276058)。V2 重新設計服務、紀錄及 CLI，但 API adapter 延續 V1 協定資訊，並非 clean-room 實作。原文授權尚未核實，未提供開源授權，公開再散布前須確認權利及服務規範。本專案與巴哈姆特無官方關係。
