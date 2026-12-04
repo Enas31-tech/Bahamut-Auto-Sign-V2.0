@@ -1,3 +1,10 @@
+# V2.0.3 Public Preview
+
+- 重整 README、快速安裝與 FAQ。
+- 新增 GitHub Pages 專案首頁及專屬咖啡支持頁。
+- 沿用既有 PayPal 連結；不含未取得的銀行 QR Code。
+- 核心程式與工作流程不變。
+
 # Changelog
 
 ## 2.0.2-public-preview

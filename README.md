@@ -1,42 +1,125 @@
-# Bahamut Auto Sign V2.0.2 Public Preview
+<div align="center">
 
-非官方巴哈姆特每日簽到工具。使用 Python 3.12 與 GitHub Actions，預設台灣時間 08:15、14:15、22:15。已驗證的每日紀錄會跳過後續登入；遇到帳號安全異常停止，暫時網路錯誤留待下一時段。此版僅支援未啟用兩步驟驗證的帳號，不會繞過額外驗證。
+# 巴哈姆特自動簽到
+### Bahamut Auto Sign
 
-## 快速部署
+**每天的簽到，交給雲端。**
 
-公開範本建立後，使用 **Use this template → Create a new repository → Private**，無須手動建立任何程式碼。維護者可使用 GitHub Desktop 一次提交完整 ZIP 解壓後的檔案（包含 `.github`），無須部署腳本。詳細見 [部署指南](DEPLOY.md)。
+![Version](https://img.shields.io/badge/version-v2.0.3--preview-147d80?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub-Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Language](https://img.shields.io/badge/語言-繁體中文-64748b?style=flat-square)
 
-## 安裝（手動備用方式）
+[![建立私人專案](https://img.shields.io/badge/開始使用-建立私人專案-16816f?style=for-the-badge&logo=github)](https://github.com/new?template_owner=Enas31-tech&template_name=Bahamut-Auto-Sign&visibility=private)
+[![請我喝咖啡](https://img.shields.io/badge/☕_請我喝咖啡-支持開發-f3c78c?style=for-the-badge&labelColor=805442)](https://enas31-tech.github.io/Bahamut-Auto-Sign/support/)
 
-1. 建立全新的私人 GitHub repository，預設分支 main。不要直接 fork 成公開執行專案。
-2. 解壓縮並上傳全部原始碼，保留 `baha/`、`tests/`、`.github/workflows/` 的路徑。
-3. Settings → Secrets and variables → Actions，新增 `USER_ACCOUNT`、`USER_PASSWORD`。不要將密碼寫入檔案。
-4. 確認 Actions 可以寫入私人 repository 的 main 分支，以保存 `signin-state.json` 和 `signin-report.md`。
-5. Actions → Bahamut Daily Sign-in → Run workflow。首次不要勾選 reset_block。
-6. 確認 Summary 與巴哈實際簽到狀態，再檢查紀錄檔是否提交。明天檢查未簽到情境。
-7. 在 https://github.com/settings/notifications 啟用 Actions 的失敗 Email 通知。通知由 GitHub 發送，並非獨立寄信服務。
+[專案網站](https://enas31-tech.github.io/Bahamut-Auto-Sign/) · [English](README.en.md) · [部署指南](DEPLOY.md) · [更新紀錄](CHANGELOG.md) · [安全政策](SECURITY.md)
 
-## Windows 本機測試
+</div>
 
-PowerShell（在解壓縮目錄）：
+> **Public Preview**：非官方工具。公開範本及網站須由維護者啟用；本版僅支援未開啟兩步驟驗證的帳號。請先確認服務規範與第三方再散布權利，勿將私人測試庫公開。
+
+## ✨ 功能特色
+
+| 功能 | 說明 |
+| :--- | :--- |
+| ☁️ 雲端執行 | 不必保持電腦或手機開機 |
+| 🕒 三時段防漏簽 | 08:15、14:15、22:15（台灣時間） |
+| ✓ 即時驗證 | 查詢簽到狀態，已驗證的當日紀錄跳過後續登入 |
+| 🔒 安全保護 | 安全異常停止重試，人工排除後可解除鎖定 |
+| 📊 紀錄報告 | 私人庫保存每日紀錄、月份統計及連續驗證天數 |
+| ✉️ 異常通知 | GitHub 原生失敗通知，須自行啟用 Email |
+
+## 🚀 快速開始（全程不必修改程式碼）
+
+### 01｜建立自己的私人專案
+
+點擊上方「建立私人專案」，或於公開來源庫選擇 **Use this template → Create a new repository**。選擇 **Private**，確認建立。不要使用 Fork；不要在公開庫輸入帳密。範本會保留 `.github/workflows` 與其他目錄，不必手動上傳。
+
+### 02｜設定帳號
+
+進入新私人庫的 **Settings → Secrets and variables → Actions → New repository secret**。
+
+| Name | Secret |
+| :--- | :--- |
+| `USER_ACCOUNT` | 巴哈姆特登入帳號 |
+| `USER_PASSWORD` | 巴哈姆特登入密碼 |
+
+請勿將帳密寫入 README、程式碼、Issues 或日誌。工作流程已明確指定簽到任務 `contents: write`，一般不需放寬全庫預設權限；若組織政策阻擋寫入，請洽管理員。
+
+### 03｜第一次執行
+
+開啟 **Actions → Offline tests** 確認測試通過，再進入 **Bahamut Daily Sign-in → Run workflow → main → Run workflow**。首次不勾選 `reset_block`。若 Actions 被停用，先依 GitHub 提示啟用。已有其他自動簽到程式者，先停用舊版。
+
+### 04｜確認結果
+
+查看 Summary，並到巴哈確認當日簽到狀態。私人庫應新增 `signin-state.json`、`signin-report.md`。翌日確認未簽到情境及排程成功。
+
+## 🕒 每日排程
+
+| 台灣時間（UTC+8） | 任務 |
+| :---: | :--- |
+| 08:15 | 每日簽到 |
+| 14:15 | 補簽檢查 |
+| 22:15 | 最後補簽及異常回報 |
+
+GitHub 排程可能延遲；已驗證的當日紀錄會略過後續登入。暫時網路錯誤留待下一時段，不密集重試。帳號安全異常立即回報失敗並停止重試。
+
+## 📬 Email 通知
+
+前往 [GitHub 個人通知設定](https://github.com/settings/notifications)，找到 Actions 通知，啟用 Email 與僅失敗通知（若介面提供）。通知由 GitHub 發送，沒有獨立 SMTP，也不使用 Discord 或 LINE。通知送達須視帳號設定及 GitHub 服務而定。
+
+## ❓ 常見問題
+
+<details><summary><b>沒有 Run workflow 按鈕？</b></summary>
+
+確認 Actions 已啟用、工作流程位於預設分支 main，並選擇 Bahamut Daily Sign-in，而非 All workflows。
+</details>
+<details><summary><b>顯示 already_signed 是錯誤嗎？</b></summary>
+
+不是，代表程式已辨識當日簽到。仍建議首次至巴哈確認。
+</details>
+<details><summary><b>遇到安全鎖定或驗證碼？</b></summary>
+
+先在巴哈網站人工處理，確認帳密及帳號狀態。排除問題後才手動執行並勾選 reset_block。程式不會繞過驗證，也不支援開啟兩步驟驗證的帳號。
+</details>
+<details><summary><b>可以修改時間嗎？</b></summary>
+
+進階使用者可修改 .github/workflows/actions.yml 的 UTC cron；最後一個時段變更時須同步修改 FINAL_SLOT 比對條件。一般使用者不用修改。
+</details>
+<details><summary><b>為什麼統計和巴哈不同？</b></summary>
+
+統計只包含本工具已記錄的日期，不是巴哈歷史累計；未執行日期不計入 unresolved。
+</details>
+
+## 🛠 開發與維護
+
+```text
+.github/workflows/   簽到及離線測試
+baha/                API、服務與狀態管理
+tests/               離線單元測試
+docs/                專案網站與咖啡支持頁
+```
+
+本機測試（非一般使用者必須步驟）：
 
 ```powershell
 py -3.12 -m pip install -r requirements.txt
 py -3.12 -m unittest discover -s tests -v
 ```
 
-若需本機實際簽到，使用安全的環境變數輸入方式設定 USER_ACCOUNT 與 USER_PASSWORD，再執行 `py -3.12 -m baha`。本機執行不自帶排程；不要同時在不同環境登入。執行後清除環境變數。
+維護者初次發布、範本及網站設定請見 [DEPLOY.md](DEPLOY.md)。請勿將私人簽到紀錄或 Git 歷史帶入公開來源庫。
 
-## 排程與異常
+## ☕ 支持開發
 
-修改 `.github/workflows/actions.yml` 的 cron（UTC），最後一個時段若修改，須同步修改 `FINAL_SLOT` 比對條件。網路暫時異常不立即重試登入，最後時段失敗才回報失敗；安全異常立即失敗，需人工排除後手動勾選 reset_block。GitHub 排程可能延遲。統計僅涵蓋本程式記錄的日期，不是巴哈歷史天數；未執行的日期不計入 unresolved。公開 repository 的簽到 job 會跳過，離線測試仍可執行。
+如果這個工具讓你的每日簽到更輕鬆，歡迎請我喝一杯咖啡，支持後續維護與相容性改善。支持完全自願，不影響任何功能。
 
-## 參考與權利
+[![請我喝咖啡](https://img.shields.io/badge/☕_請我喝咖啡-支持開發-f3c78c?style=for-the-badge&labelColor=805442)](https://enas31-tech.github.io/Bahamut-Auto-Sign/support/) · [PayPal 直接支持](https://www.paypal.com/ncp/payment/TGQYT6FMRA7J4)
 
-技術參考：https://home.gamer.com.tw/artwork.php?sn=6276058 。V2 重新設計服務、紀錄與 CLI，但 API adapter 延續 V1 的協定資訊，非 clean-room 實作。原文授權未核實，暫未提供開源授權，公開再散布前須確認相關權利與巴哈服務規範。非官方產品。
+作者其他專案：[Illustrator 中文工具箱](https://github.com/Enas31-tech/Ladygin-Illustrator-zh-TW)
 
-## 驗收狀態
+## 📌 驗收、致謝及權利
 
-V2.0 已在私人 GitHub 專案通過離線測試、真實帳號已簽到狀態查詢與紀錄提交。V2.0.2 保留核心程式；跨日簽到、補簽、Email 和GitHub Desktop 發布流程實機測試仍待驗證。公開前仍須確認授權。
+V2.0 已通過私人庫離線測試、真實帳號已簽到狀態查詢及紀錄提交。跨日自動簽到、補簽、Email 通知與範本安裝仍待實機驗證。V2.0.3 為文件與網站更新，未修改簽到核心。
 
-English: [README.en.md](README.en.md)
+技術參考：[巴哈姆特自動簽到文章](https://home.gamer.com.tw/artwork.php?sn=6276058)。V2 重新設計服務、紀錄及 CLI，但 API adapter 延續 V1 協定資訊，並非 clean-room 實作。原文授權尚未核實，未提供開源授權，公開再散布前須確認權利及服務規範。本專案與巴哈姆特無官方關係。

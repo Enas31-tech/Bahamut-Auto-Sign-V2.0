@@ -18,3 +18,7 @@
 4. 確認巴哈實際簽到與紀錄提交。於 GitHub 個人通知設定啟用 Actions 失敗 Email。
 
 English: After rights clearance, create a fresh repository in GitHub Desktop, copy the extracted source tree including dotfiles, review changes, commit and publish. Mark it as a template in Settings → General. Users create a private repository via Use this template and configure USER_ACCOUNT and USER_PASSWORD as Actions secrets. No deployment script or manual code entry is needed. Never publish private history or state. Desktop publishing has not been tested here.
+
+## 專案網站（GitHub Pages）
+
+公開來源庫名稱預設 `Bahamut-Auto-Sign`。在 Settings → Pages 選擇 Deploy from a branch、main、/docs，按 Save。首頁預期為 https://enas31-tech.github.io/Bahamut-Auto-Sign/ ，支持頁為 /support/。如果使用其他庫名，須同步修改 README 及 docs 網站的絕對連結。範本入口須於 Settings → General 勾選 Template repository 後才可使用。首次發布前請核對 PayPal 收款資訊；本版沒有銀行 QR Code。公開庫不得設定巴哈帳密，私人使用者無須啟用 Pages。
