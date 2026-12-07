@@ -11,7 +11,6 @@
 ![Language](https://img.shields.io/badge/語言-繁體中文-64748b?style=flat-square)
 
 [![建立私人專案](https://img.shields.io/badge/開始使用-建立私人專案-16816f?style=for-the-badge&logo=github)](https://github.com/new?template_owner=Enas31-tech&template_name=Bahamut-Auto-Sign-V2.0-Preview&visibility=private)
-[![請我喝咖啡](https://img.shields.io/badge/☕_請我喝咖啡-支持開發-f3c78c?style=for-the-badge&labelColor=805442)](https://enas31-tech.github.io/Bahamut-Auto-Sign-V2.0-Preview/support/index.html)
 
 [專案網站](https://enas31-tech.github.io/Bahamut-Auto-Sign-V2.0-Preview/) · [English](README.en.md) · [部署指南](DEPLOY.md) · [更新紀錄](CHANGELOG.md) · [安全政策](SECURITY.md)
 
@@ -71,12 +70,6 @@
 
 GitHub 排程可能延遲；已驗證的當日紀錄會略過後續登入。暫時網路錯誤留待下一時段，不密集重試。帳號安全異常立即回報失敗並停止重試。
 
-## ☕ 支持開發
-
-如果這個工具讓你的每日簽到更輕鬆，歡迎請我喝一杯咖啡，支持後續維護與相容性改善。支持完全自願，不影響任何功能。
-
-[![請我喝咖啡](https://img.shields.io/badge/☕_請我喝咖啡-支持開發-f3c78c?style=for-the-badge&labelColor=805442)](https://enas31-tech.github.io/Bahamut-Auto-Sign-V2.0-Preview/support/index.html) · [PayPal 直接支持](https://www.paypal.com/ncp/payment/TGQYT6FMRA7J4)
-
 作者其他專案：[Illustrator 中文工具箱](https://github.com/Enas31-tech/Ladygin-Illustrator-zh-TW)
 
 
@@ -113,7 +106,7 @@ GitHub 排程可能延遲；已驗證的當日紀錄會略過後續登入。暫�
 .github/workflows/   簽到及離線測試
 baha/                API、服務與狀態管理
 tests/               離線單元測試
-docs/                專案網站與咖啡支持頁
+docs/                專案網站
 ```
 
 本機測試（非一般使用者必須步驟）：
