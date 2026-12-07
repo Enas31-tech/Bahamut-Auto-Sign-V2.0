@@ -12,7 +12,7 @@
 
 [![建立私人專案](https://img.shields.io/badge/開始使用-建立私人專案-16816f?style=for-the-badge&logo=github)](https://github.com/new?template_owner=Enas31-tech&template_name=Bahamut-Auto-Sign-V2.0-Preview&visibility=private)
 
-[專案網站](https://enas31-tech.github.io/Bahamut-Auto-Sign-V2.0-Preview/) · [English](README.en.md) · [部署指南](DEPLOY.md) · [更新紀錄](CHANGELOG.md) · [安全政策](SECURITY.md)
+[專案網站](https://enas31-tech.github.io/Bahamut-Auto-Sign-V2.0-Preview/) · [English](README.en.md) · [部署指南](DEPLOY.md) · [更新紀錄](CHANGELOG.md) · [安全政策](SECURITY.md) · [支持作者](https://enas31-tech.github.io/Bahamut-Auto-Sign-V2.0-Preview/support/)
 
 </div>
 
