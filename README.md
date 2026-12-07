@@ -14,7 +14,7 @@
 
 [專案網站](https://enas31-tech.github.io/Bahamut-Auto-Sign-V2.0-Preview/) · [English](README.en.md) · [部署指南](DEPLOY.md) · [更新紀錄](CHANGELOG.md) · [安全政策](SECURITY.md)
 
-<a href="https://enas31-tech.github.io/Bahamut-Auto-Sign-V2.0-Preview/support/"><img src="https://img.shields.io/badge/%E6%94%AF%E6%8C%81%E4%BD%9C%E8%80%85-%E6%89%93%E8%B3%9E%E6%94%AF%E6%8C%81-f59e0b?style=for-the-badge" alt="支持作者／打賞支持"></a>
+<a href="https://enas31-tech.github.io/Bahamut-Auto-Sign-V2.0-Preview/support/"><img src="https://img.shields.io/badge/%E8%AB%8B%E4%BD%9C%E8%80%85%E5%96%9D%E5%92%96%E5%95%A1-f59e0b?style=for-the-badge" alt="請作者喝咖啡"></a>
 
 </div>
 
