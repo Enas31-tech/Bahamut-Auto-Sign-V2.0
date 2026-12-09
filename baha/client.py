@@ -1,13 +1,15 @@
 """Transport adapter for the API contract used by the tested V1 series."""
 import secrets
 import requests
+from .totp import generate
 
 class SafetyStop(Exception): pass
 class RetryLater(Exception): pass
 
 class Client:
-    def __init__(self, account, password):
+    def __init__(self, account, password, totp_secret=None):
         self.account, self.password = account, password
+        self.totp_secret = totp_secret
         self.http = requests.Session()
         self.headers = {}
 
@@ -31,8 +33,14 @@ class Client:
     def login(self):
         if not self.account or not self.password:
             raise SafetyStop('Missing credentials')
+        otp = ''
+        if self.totp_secret is not None:
+            try:
+                otp = generate(self.totp_secret)
+            except ValueError:
+                raise SafetyStop('Invalid TOTP configuration') from None
         response = self.request('mobile_app/user/v3/do_login.php',
-            dict(uid=self.account, passwd=self.password, twoStepAuth='', vcode='7045'),
+            dict(uid=self.account, passwd=self.password, twoStepAuth=otp, vcode='7045'),
             {'User-Agent':'Bahadroid (https://www.gamer.com.tw/)', 'Cookie':'ckAPP_VCODE=7045'})
         cookie = response.cookies.get('BAHARUNE')
         if not cookie:

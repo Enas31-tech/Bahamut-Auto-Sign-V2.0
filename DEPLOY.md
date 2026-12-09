@@ -13,7 +13,7 @@
 ## 使用者：從範本建立私人庫
 
 1. 在公開來源庫按 Use this template → Create a new repository，選 Private。全部目錄會被複製，不必手動撰寫或上傳程式碼。
-2. Settings → Secrets and variables → Actions，新增 USER_ACCOUNT、USER_PASSWORD。不要將密碼寫入程式碼或聊天。工作流程已指定 contents: write，不必主動放寬全庫預設權限。
+2. Settings → Secrets and variables → Actions，新增 USER_ACCOUNT、USER_PASSWORD。已啟用 TOTP 者另設定 TOTP_SECRET（原始 Base32 密鑰），請先評估兩因素同存於 GitHub 的風險。不要將密碼寫入程式碼或聊天。工作流程已指定 contents: write，不必主動放寬全庫預設權限。
 3. 確認 Offline tests 成功，停用舊版簽到，再手動執行 Bahamut Daily Sign-in（不要勾 reset_block，除非已人工排除安全異常）。
 4. 確認巴哈實際簽到與紀錄提交。於 GitHub 個人通知設定啟用 Actions 失敗 Email。
 

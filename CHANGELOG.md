@@ -1,3 +1,9 @@
+# V2.2.0-preview.1
+
+- Implement optional RFC 6238 SHA-1 TOTP, 30-second period, six digits.
+- Pass code in existing twoStepAuth field; wire optional Actions secret.
+- 13 offline tests passed; live API acceptance not verified.
+
 # V2.0.4 Public Preview
 
 - 修正公開儲存庫、GitHub Pages 與範本連結。

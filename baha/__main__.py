@@ -17,7 +17,7 @@ def main():
     final = manual or now.hour >= 22 or os.getenv('FINAL_SLOT') == 'true'
     try:
         ledger = Ledger('signin-state.json')
-        status, reason, code = run(ledger, now, lambda: Client(os.getenv('USER_ACCOUNT',''), os.getenv('USER_PASSWORD','')), reset, final)
+        status, reason, code = run(ledger, now, lambda: Client(os.getenv('USER_ACCOUNT',''), os.getenv('USER_PASSWORD',''), os.getenv('TOTP_SECRET') or None), reset, final)
         report = ledger.report(now.date())
         Path('signin-report.md').write_text(report, encoding='utf-8')
         summary = f'{now.date()}: {status} — {reason}\n\n{report}'
