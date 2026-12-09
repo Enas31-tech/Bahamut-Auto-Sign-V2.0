@@ -33,6 +33,7 @@ jobs:
         env:
           USER_ACCOUNT: ${{ secrets.USER_ACCOUNT }}
           USER_PASSWORD: ${{ secrets.USER_PASSWORD }}
+          TOTP_SECRET: ${{ secrets.TOTP_SECRET }}
           RESET_BLOCK: ${{ inputs.reset_block }}
           FINAL_SLOT: ${{ github.event.schedule == '15 14 * * *' }}
       - name: Save non-sensitive daily records
