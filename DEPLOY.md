@@ -2,7 +2,7 @@
 
 ## 維護者：升級既有公開來源庫
 
-維持原專案 `Bahamut-Auto-Sign-V2.0`，不另建公開庫。公開庫僅發布來源及離線測試；私人庫才執行簽到。確認再散布權利、服務規範及驗收條件後再正式發布。
+維持原專案 `Bahamut-Auto-Sign-V2.2`，不另建公開庫。公開庫僅發布來源及離線測試；私人庫才執行簽到。確認再散布權利、服務規範及驗收條件後再正式發布。
 
 1. 從既有 main 建立文件更新分支，只提交本次核准的文件差異。
 2. 檢查 Offline tests、檔案差異及歷史敏感資料；通過後合併。
@@ -20,4 +20,4 @@ English: After rights clearance, update the existing public source repository th
 
 ## 專案網站（GitHub Pages）
 
-公開來源庫名稱預設 `Bahamut-Auto-Sign-V2.0`。在 Settings → Pages 選擇 Deploy from a branch、main、/docs，按 Save。首頁預期為 https://enas31-tech.github.io/Bahamut-Auto-Sign-V2.0/ ，支持頁為 /support/。如果使用其他庫名，須同步修改 README 及 docs 網站的絕對連結。範本入口須於 Settings → General 勾選 Template repository 後才可使用。首次發布前請核對 PayPal 收款資訊；付款頁及外部圖片的實際內容、收款資訊與授權尚待維護者核對。公開庫不得設定巴哈帳密，私人使用者無須啟用 Pages。
+公開來源庫名稱預設 `Bahamut-Auto-Sign-V2.2`。在 Settings → Pages 選擇 Deploy from a branch、main、/docs，按 Save。首頁預期為 https://enas31-tech.github.io/Bahamut-Auto-Sign-V2.2/ ，支持頁為 /support/。如果使用其他庫名，須同步修改 README 及 docs 網站的絕對連結。範本入口須於 Settings → General 勾選 Template repository 後才可使用。首次發布前請核對 PayPal 收款資訊；付款頁及外部圖片的實際內容、收款資訊與授權尚待維護者核對。公開庫不得設定巴哈帳密，私人使用者無須啟用 Pages。
