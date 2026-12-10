@@ -1,0 +1,18 @@
+test_already (test_service.Tests.test_already) ... ok
+test_block (test_service.Tests.test_block) ... ok
+test_reset (test_service.Tests.test_reset) ... ok
+test_signed (test_service.Tests.test_signed) ... ok
+test_temporary (test_service.Tests.test_temporary) ... ok
+test_unverified (test_service.Tests.test_unverified) ... ok
+test_invalid (test_totp.TotpTests.test_invalid) ... ok
+test_invalid_seed_stops_before_network (test_totp.TotpTests.test_invalid_seed_stops_before_network) ... ok
+test_login_field (test_totp.TotpTests.test_login_field) ... ok
+test_normalization (test_totp.TotpTests.test_normalization) ... ok
+test_regular_login (test_totp.TotpTests.test_regular_login) ... ok
+test_rejected (test_totp.TotpTests.test_rejected) ... ok
+test_rfc6238 (test_totp.TotpTests.test_rfc6238) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.012s
+
+OK

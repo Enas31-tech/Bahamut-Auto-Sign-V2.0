@@ -1,3 +1,11 @@
+# V2.2.0-rc.1 — release preparation
+
+- Documentation-only review based on public main commit 735f80a.
+- Both login modes reported successful by the maintainer; 13 offline tests passed in GitHub Actions and local review.
+- Retain private-only execution, existing schedules and unchanged Python core.
+- Correct repository links and deployment guidance.
+- Release blocked pending rights/service compliance, security review of repository history and independent scheduled-run evidence.
+
 # V2.2.0-preview.1
 
 - Implement optional RFC 6238 SHA-1 TOTP, 30-second period, six digits.

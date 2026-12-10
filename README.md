@@ -5,20 +5,20 @@
 
 **每天的簽到，交給雲端。**
 
-![Version](https://img.shields.io/badge/version-v2.1.0--preview-147d80?style=flat-square)
+![Version](https://img.shields.io/badge/version-v2.2.0--rc.1-147d80?style=flat-square)
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub-Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Language](https://img.shields.io/badge/語言-繁體中文-64748b?style=flat-square)
 
-[![建立私人專案](https://img.shields.io/badge/開始使用-建立私人專案-16816f?style=for-the-badge&logo=github)](https://github.com/new?template_owner=Enas31-tech&template_name=Bahamut-Auto-Sign-V2.0-Preview&visibility=private)
+[![建立私人專案](https://img.shields.io/badge/開始使用-建立私人專案-16816f?style=for-the-badge&logo=github)](https://github.com/new?template_owner=Enas31-tech&template_name=Bahamut-Auto-Sign-V2.0&visibility=private)
 
-[專案網站](https://enas31-tech.github.io/Bahamut-Auto-Sign-V2.0-Preview/) · [English](README.en.md) · [部署指南](DEPLOY.md) · [更新紀錄](CHANGELOG.md) · [安全政策](SECURITY.md)
+[專案網站](https://enas31-tech.github.io/Bahamut-Auto-Sign-V2.0/) · [English](README.en.md) · [部署指南](DEPLOY.md) · [更新紀錄](CHANGELOG.md) · [安全政策](SECURITY.md)
 
-<a href="https://enas31-tech.github.io/Bahamut-Auto-Sign-V2.0-Preview/support/"><img src="https://img.shields.io/badge/%E8%AB%8B%E4%BD%9C%E8%80%85%E5%96%9D%E5%92%96%E5%95%A1-f59e0b?style=for-the-badge" alt="請作者喝咖啡"></a>
+<a href="https://enas31-tech.github.io/Bahamut-Auto-Sign-V2.0/support/"><img src="https://img.shields.io/badge/%E8%AB%8B%E4%BD%9C%E8%80%85%E5%96%9D%E5%92%96%E5%95%A1-f59e0b?style=for-the-badge" alt="請作者喝咖啡"></a>
 
 </div>
 
-> **Public Preview**：非官方工具。公開範本及網站須由維護者啟用；本版支援一般登入與 TOTP 兩步驟驗證（TOTP 真實登入尚待驗證）。請先確認服務規範與第三方再散布權利，勿將私人測試庫公開。
+> **Public Preview**：非官方工具。公開範本及網站須由維護者啟用；本版支援一般登入與 TOTP 兩步驟驗證（兩種登入模式已獲使用者實機成功回報）。請先確認服務規範與第三方再散布權利，勿將私人測試庫公開。
 
 ## ✨ 功能特色
 
@@ -81,6 +81,11 @@ GitHub 排程可能延遲；已驗證的當日紀錄會略過後續登入。暫�
 
 ## ❓ 常見問題
 
+<details><summary><b>公開來源庫的排程顯示 Skipped？</b></summary>
+
+這是預期的安全限制：只有私人庫的 main 分支會執行簽到。公開庫僅提供來源、離線測試與網站。請在私人庫查看實際簽到紀錄。
+</details>
+
 <details><summary><b>沒有 Run workflow 按鈕？</b></summary>
 
 確認 Actions 已啟用、工作流程位於預設分支 main，並選擇 Bahamut Daily Sign-in，而非 All workflows。
@@ -123,6 +128,6 @@ py -3.12 -m unittest discover -s tests -v
 
 ## 📌 版本驗收
 
-V2.0 已通過私人庫離線測試、真實帳號已簽到狀態查詢及紀錄提交。跨日自動簽到、補簽、Email 通知與範本安裝仍待實機驗證。本 V2.2.0-preview.1 實作 TOTP 產生器與登入欄位整合，13 項離線測試通過；真實兩步驟登入及跨日排程仍待驗證。
+V2.0 已通過私人庫離線測試、真實帳號已簽到狀態查詢及紀錄提交。跨日自動簽到、補簽、Email 通知與範本安裝仍待實機驗證。本 V2.2.0-preview.1 實作 TOTP 產生器與登入欄位整合，13 項離線測試通過；兩種登入模式已獲使用者實機成功回報，跨日排程仍待獨立驗證。
 
 [來源與授權說明](CREDITS.md)
