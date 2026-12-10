@@ -12,11 +12,11 @@
 ![GitHub Actions](https://img.shields.io/badge/GitHub-Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Language](https://img.shields.io/badge/語言-繁體中文-64748b?style=flat-square)
 
-[![建立私人專案](https://img.shields.io/badge/開始使用-建立私人專案-16816f?style=for-the-badge&logo=github)](https://github.com/new?template_owner=Enas31-tech&template_name=Bahamut-Auto-Sign-V2.0&visibility=private)
+[![建立私人專案](https://img.shields.io/badge/開始使用-建立私人專案-16816f?style=for-the-badge&logo=github)](https://github.com/new?template_owner=Enas31-tech&template_name=Bahamut-Auto-Sign-V2.2&visibility=private)
 
-[專案網站](https://enas31-tech.github.io/Bahamut-Auto-Sign-V2.0/) · [English](README.en.md) · [部署指南](DEPLOY.md) · [更新紀錄](CHANGELOG.md) · [安全政策](SECURITY.md)
+[專案網站](https://enas31-tech.github.io/Bahamut-Auto-Sign-V2.2/) · [English](README.en.md) · [部署指南](DEPLOY.md) · [更新紀錄](CHANGELOG.md) · [安全政策](SECURITY.md)
 
-<a href="https://enas31-tech.github.io/Bahamut-Auto-Sign-V2.0/support/"><img src="https://img.shields.io/badge/%E8%AB%8B%E4%BD%9C%E8%80%85%E5%96%9D%E5%92%96%E5%95%A1-f59e0b?style=for-the-badge" alt="請作者喝咖啡"></a>
+<a href="https://enas31-tech.github.io/Bahamut-Auto-Sign-V2.2/support/"><img src="https://img.shields.io/badge/%E8%AB%8B%E4%BD%9C%E8%80%85%E5%96%9D%E5%92%96%E5%95%A1-f59e0b?style=for-the-badge" alt="請作者喝咖啡"></a>
 
 </div>
 
@@ -122,7 +122,7 @@ GitHub Actions 排程屬於盡力而為服務，實際啟動時間可能延遲�
 <details>
 <summary><b>沒有 Run workflow 按鈕怎麼辦？</b></summary>
 
-確認 Actions 已啟用、工作流程已存在於預設分支 `main)，並選擇 **Bahamut Daily Sign-in** 工作流程，而不是 All workflows。
+確認 Actions 已啟用、工作流程已存在於預設分支 `main`，並選擇 **Bahamut Daily Sign-in** 工作流程，而不是 All workflows。
 </details>
 
 <details>
@@ -134,7 +134,7 @@ GitHub Actions 排程屬於盡力而為服務，實際啟動時間可能延遲�
 <details>
 <summary><b>遇到安全鎖定、驗證碼或登入異常怎麼辦？</b></summary>
 
-請先前往巴哈姆特網站人工處理，確認帳密及帳號狀態。排除問題後，才可手動執行並視情況勾選 `reset_block)。
+請先前往巴哈姆特網站人工處理，確認帳密及帳號狀態。排除問題後，才可手動執行並視情況勾選 `reset_block`。
 
 程式不會繞過安全驗證；TOTP 錯誤或其他安全驗證要求會停止執行，不會自動降級登入。目前不支援簡訊、Email、推播及硬體金鑰驗證。
 </details>
@@ -160,6 +160,10 @@ GitHub Actions 排程屬於盡力而為服務，實際啟動時間可能延遲�
 - 工作流程已明確設定必要的 `contents: write` 工作權限；一般情況不需要放寬整個儲存庫的預設權限。
 
 詳細規範請見[安全政策](SECURITY.md)。
+
+## 相關文章
+
+- [巴哈姆特相關文章](https://home.gamer.com.tw/artwork.php?sn=6442709)
 
 ## 專案定位與使用須知
 
@@ -197,6 +201,6 @@ docs/                GitHub Pages 專案網站
 
 讓日常流程更簡單，讓自動化更容易管理。
 
-[專案網站](https://enas31-tech.github.io/Bahamut-Auto-Sign-V2.0/) · [更新紀錄](CHANGELOG.md) · [安全政策](SECURITY.md)
+[專案網站](https://enas31-tech.github.io/Bahamut-Auto-Sign-V2.2/) · [更新紀錄](CHANGELOG.md) · [安全政策](SECURITY.md)
 
 </div>
